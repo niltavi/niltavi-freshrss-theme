@@ -1,0 +1,11 @@
+/* Niltavi: compact view with the image on the left */
+html.nt-view-compact #stream.normal :is(.flux, .flux:hover, .flux.current, .flux.not_read, .flux.favorite):not(.active) {
+	grid-template-columns: auto minmax(0, 1fr);
+	grid-template-areas: "thumb head" "thumb body";
+	padding: 12px 0 12px 12px;
+}
+
+html.nt-view-compact #stream.normal .flux:not(.active) > .flux_header,
+html.nt-view-compact #stream.normal .flux:not(.active) .flux_content .content {
+	padding-inline: 0 16px;
+}

@@ -1,0 +1,8 @@
+{
+	"name": "Niltavi Theme",
+	"author": "niltavi",
+	"description": "Behaviour for the Niltavi theme: folded posts, compact, card, timeline and newspaper views, and settings.",
+	"version": "0.4.0",
+	"entrypoint": "NiltaviTheme",
+	"type": "user"
+}
