@@ -3031,10 +3031,13 @@ input[type="radio"] {
 	cursor: pointer;
 }
 
+/* Without the extension's excerpt, a folded post shows its first four lines */
 #stream.normal .flux:not(.active) .flux_content .content > .text {
-	max-height: 7em;
+	display: -webkit-box;
 	color: var(--nt-muted);
 	overflow: hidden;
+	-webkit-box-orient: vertical;
+	-webkit-line-clamp: 4;
 }
 
 #stream.normal .flux:not(.active) .flux_content .content > .nt-preview ~ .text,
@@ -4948,7 +4951,8 @@ img.favicon.nt-favicon-default {
 		margin: 0;
 	}
 
-	:root:root:root .nav_menu:not(.nav_mobile) #nav_menu_toggle_aside,
+	/* The extension's tab bar opens the subscriptions; with the theme alone this button stays */
+	:root:root:root.nt-has-tabbar .nav_menu:not(.nav_mobile) #nav_menu_toggle_aside,
 	:root:root:root .nav_menu .view-global {
 		display: none;
 	}
