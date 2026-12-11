@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+	<head><title>Niltavi demo feeds</title></head>
+	<body>
+		<outline text="Design">
+			<outline type="rss" text="Dezeen" xmlUrl="https://www.dezeen.com/feed/" htmlUrl="https://www.dezeen.com/" />
+			<outline type="rss" text="designboom" xmlUrl="https://www.designboom.com/feed/" htmlUrl="https://www.designboom.com/" />
+			<outline type="rss" text="Design Milk" xmlUrl="https://design-milk.com/feed/" htmlUrl="https://design-milk.com/" />
+		</outline>
+		<outline text="Art">
+			<outline type="rss" text="Colossal" xmlUrl="https://www.thisiscolossal.com/feed/" htmlUrl="https://www.thisiscolossal.com/" />
+			<outline type="rss" text="Creative Boom" xmlUrl="https://www.creativeboom.com/feed/" htmlUrl="https://www.creativeboom.com/" />
+		</outline>
+		<outline text="Reading">
+			<outline type="rss" text="The Paris Review" xmlUrl="https://www.theparisreview.org/blog/feed/" htmlUrl="https://www.theparisreview.org/blog/" />
+			<outline type="rss" text="The Marginalian" xmlUrl="https://www.themarginalian.org/feed/" htmlUrl="https://www.themarginalian.org/" />
+		</outline>
+		<outline text="Science">
+			<outline type="rss" text="NASA Image of the Day" xmlUrl="https://www.nasa.gov/feeds/iotd-feed/" htmlUrl="https://www.nasa.gov/image-of-the-day/" />
+			<outline type="rss" text="Quanta Magazine" xmlUrl="https://www.quantamagazine.org/feed/" htmlUrl="https://www.quantamagazine.org/" />
+		</outline>
+	</body>
+</opml>

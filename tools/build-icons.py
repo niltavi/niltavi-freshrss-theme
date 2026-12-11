@@ -7,7 +7,9 @@ import re
 import sys
 
 SRC = pathlib.Path(sys.argv[1])
-OUT = pathlib.Path(__file__).resolve().parent.parent / 'Niltavi' / 'icons'
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+OUT = ROOT / 'Niltavi' / 'icons'
+EXT_OUT = ROOT / 'xExtension-NiltaviTheme' / 'static' / 'icons'  # icons only the extension uses
 INK = '#283e38'
 ACCENT = '#3a5cf4'
 GOLD = '#e6bd41'
@@ -54,12 +56,14 @@ ICONS = {
 	'view-normal': ('outline', 'list', INK),
 	'view-reader': ('outline', 'book', INK),
 	'warning': ('outline', 'alert-triangle', INK),
-	# Views added by the NiltaviTheme extension
+	# Views added by the NiltaviTheme extension (written to EXT_OUT)
 	'nt-cards': ('outline', 'layout-cards', INK),
 	'nt-timeline': ('outline', 'timeline-event', INK),
 }
 
 OUT.mkdir(parents=True, exist_ok=True)
+EXT_OUT.mkdir(parents=True, exist_ok=True)
+EXTENSION_ONLY = {'nt-cards', 'nt-timeline'}
 for name, (style, tabler, color) in ICONS.items():
 	svg = (SRC / style / f'{tabler}.svg').read_text()
 	svg = re.sub(r'\s*class="[^"]*"', '', svg)
@@ -67,5 +71,5 @@ for name, (style, tabler, color) in ICONS.items():
 	svg = svg.replace('currentColor', color).replace('stroke-width="2"', 'stroke-width="1.75"')
 	svg = re.sub(r'>\s+<', '><', svg.strip())
 	svg = re.sub(r'\s+', ' ', svg)
-	(OUT / f'{name}.svg').write_text(svg + '\n')
+	((EXT_OUT if name in EXTENSION_ONLY else OUT) / f'{name}.svg').write_text(svg + '\n')
 print(len(ICONS), 'icons written to', OUT)

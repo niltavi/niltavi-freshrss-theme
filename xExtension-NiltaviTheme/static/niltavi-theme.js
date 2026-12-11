@@ -20,6 +20,10 @@ const VIEW_LABELS = {
 const VIEW_KEY = 'niltavi.view';
 const ICON_VERSION = '4';
 
+// Icons for the extension's own buttons live in static/icons, served through ext.php like this script.
+const SCRIPT_URL = document.currentScript?.src ?? '';
+const extIcon = name => SCRIPT_URL.replace(/niltavi-theme\.js.*$/, `icons%2F${name}.svg&v=${ICON_VERSION}`);
+
 const readView = () => {
 	try {
 		const view = localStorage.getItem(VIEW_KEY);
@@ -68,7 +72,7 @@ function setupViews(stream) {
 		const icon = document.createElement('img');
 		icon.className = 'icon';
 		icon.alt = '';
-		icon.src = iconBase + 'nt-' + view + '.svg';
+		icon.src = extIcon('nt-' + view);
 		button.append(icon);
 		anchor.after(button);
 		anchor = button;
@@ -83,7 +87,7 @@ function setupViews(stream) {
 	}
 
 	// Browsers keep theme icons for 30 days; a version query picks up redrawn ones.
-	group.querySelectorAll('img.icon').forEach(img => {
+	group.querySelectorAll('img.icon:not([src*="ext.php"])').forEach(img => {
 		img.src = img.getAttribute('src').split('?')[0] + '?v=' + ICON_VERSION;
 	});
 
@@ -223,13 +227,11 @@ function setupMore() {
 	button.title = label;
 	button.setAttribute('aria-label', label);
 	button.setAttribute('aria-expanded', 'false');
-	if (anyIcon) {
-		const icon = document.createElement('img');
-		icon.className = 'icon';
-		icon.alt = '';
-		icon.src = anyIcon.getAttribute('src').replace(/[^/]+$/, 'nt-more.svg');
-		button.append(icon);
-	}
+	const icon = document.createElement('img');
+	icon.className = 'icon';
+	icon.alt = '';
+	icon.src = extIcon('nt-more');
+	button.append(icon);
 	button.addEventListener('click', () => {
 		const open = nav.classList.toggle('nt-more-open');
 		button.setAttribute('aria-expanded', String(open));
