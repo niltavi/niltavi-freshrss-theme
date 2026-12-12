@@ -49,4 +49,4 @@ The checker must report 0 errors and 0 warnings. `demo.sh` starts a FreshRSS con
 
 ## Release
 
-Bump `version` in both `metadata.json` files when behaviour changes. Commit and push to `main`, then update the maintainer's instance with `sh tools/deploy.sh`.
+Bump `version` in both `metadata.json` files when behaviour changes. Commit and push to `main`, then update the maintainer's instance with `sh tools/deploy.sh`, which reads the ssh host and folder from the uncommitted `tools/deploy.local`.
