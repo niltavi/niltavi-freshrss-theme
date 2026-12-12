@@ -18,7 +18,7 @@ The project has two parts. **The theme changes only the look, and the extension 
 
 ![The newspaper view turning three pages, opening a story, and going back](docs/assets/screenshots/newspaper.gif)
 
-*Newspaper view*
+<p align="right"><em>Newspaper view</em></p>
 
 ## What the theme and the extension do
 
@@ -40,19 +40,19 @@ All the views above come from the extension, so **I recommend installing the the
 
 ![Channel view in light mode](docs/assets/screenshots/channel.png)
 
-*Channel view*
+<p align="right"><em>Channel view</em></p>
 
 ![Cards view](docs/assets/screenshots/cards.png)
 
-*Cards view*
+<p align="right"><em>Cards view</em></p>
 
 ![Compact view](docs/assets/screenshots/compact.png)
 
-*Compact view*
+<p align="right"><em>Compact view</em></p>
 
 ![Newspaper view in dark mode](docs/assets/screenshots/newspaper-dark.png)
 
-*Newspaper view in dark mode*
+<p align="right"><em>Newspaper view in dark mode</em></p>
 
 ## How to install
 

@@ -18,7 +18,7 @@
 
 ![报纸视图连翻三版，打开一篇文章，再返回](../assets/screenshots/newspaper.gif)
 
-*报纸视图*
+<p align="right"><em>报纸视图</em></p>
 
 ## 主题和扩展分别做了什么
 
@@ -40,19 +40,19 @@
 
 ![浅色频道视图](../assets/screenshots/channel.png)
 
-*频道视图*
+<p align="right"><em>频道视图</em></p>
 
 ![卡片视图](../assets/screenshots/cards.png)
 
-*卡片视图*
+<p align="right"><em>卡片视图</em></p>
 
 ![紧凑视图](../assets/screenshots/compact.png)
 
-*紧凑视图*
+<p align="right"><em>紧凑视图</em></p>
 
 ![深色报纸视图](../assets/screenshots/newspaper-dark.png)
 
-*深色模式下的报纸视图*
+<p align="right"><em>深色模式下的报纸视图</em></p>
 
 ## 如何安装
 
