@@ -78,7 +78,7 @@ After adding the theme mount, recreate the container once for it to take effect.
 
 If your AI assistant can reach the server, you can also send it this line and let it do the install:
 
-> Install niltavi-theme on my FreshRSS instance: niltavi-freshrss-theme
+> Install [niltavi-theme](./) on my FreshRSS instance
 
 <br />
 

@@ -78,7 +78,7 @@ services:
 
 如果你的 AI 助手能访问服务器，也可以直接将这句话发给它，让它代为安装：
 
-> 帮我为我的 FreshRSS 实例安装 niltavi-theme：niltavi-freshrss-theme
+> 帮我为我的 FreshRSS 实例安装 [niltavi-theme](../../)
 
 <br />
 
