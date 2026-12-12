@@ -34,6 +34,7 @@ Copy files and edit mounts. Do not run this repository's scripts on someone else
 - Base styles use ID selectors, so overrides often need a `:root:root…` prefix. Raise specificity rather than using `!important`.
 - Hover states must not change padding, margins, or size.
 - Regenerate icons with `python3 tools/build-icons.py <@tabler/icons icons folder>`. When an icon changes, bump `ICON_VERSION` in `niltavi-theme.js`, since browsers cache icons for 30 days.
+- The project icon's source is `docs/assets/icon/symbol.svg`, traced from an image-model drawing. After changing it, run `python3 tools/generate-icon.py` and upload `icon-512.png` (Gitea avatar) and `icon-1024.png` again wherever the icon is used.
 
 ## Check
 

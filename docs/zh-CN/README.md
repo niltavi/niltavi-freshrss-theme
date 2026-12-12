@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="../assets/niltavi-bird.svg" width="112" alt="一只停在枝头的蓝黄色仙鹟" />
+<img src="../assets/icon/favicon.svg" width="112" alt="" />
 
 # Niltavi for FreshRSS
 

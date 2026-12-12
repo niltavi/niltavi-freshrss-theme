@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="docs/assets/niltavi-bird.svg" width="112" alt="A blue and yellow niltava resting on a branch" />
+<img src="docs/assets/icon/favicon.svg" width="112" alt="" />
 
 # Niltavi for FreshRSS
 
