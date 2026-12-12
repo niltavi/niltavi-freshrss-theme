@@ -12,44 +12,58 @@
 
 ---
 
-Niltavi 把一页好纸的从容带进 [FreshRSS](https://freshrss.org)。白天，文字落在温暖的纸面上，墨色如林，一抹仙鹟蓝标出新到的文章；入夜，纸面隐去，换作林间入暮后的深蓝，字迹依旧柔和清晰。留白宽绰，字体雅致，细节不多，件件用心。在文章之前，没有什么会先来抢你的注意。
+[FreshRSS](https://freshrss.org) 是一款自建的 RSS 阅读器，功能足够完善，但默认界面更像一个管理后台，订阅一多，满屏的列表和按钮读起来比较累。Niltavi for FreshRSS 将 [Niltavi UI](https://ui.niltavi.com/zh/) 的配色和排版搬进了 FreshRSS 中：浅色模式是暖米色的纸面，深色模式是深蓝底，字号和行宽都按阅读来调整，界面上不需要的装饰也去掉了。
 
-![报纸视图连翻三版，打开一篇文章成为整版专版，再返回](../assets/screenshots/newspaper.gif)
+整个项目分为两部分，**「主题」只改外观，「扩展」负责增加新的阅读视图**，两者可以单独安装。
 
-**主题**
+![报纸视图连翻三版，打开一篇文章，再返回](../assets/screenshots/newspaper.gif)
 
-- 把订阅排成频道：每篇文章放在柔和的气泡里，旁边是订阅源图标，每天之间有日期分隔。
-- 跟随系统切换深浅色：白天是暖纸，夜里是林间深蓝。
-- 大屏上适度加宽阅读栏、放大字号，到舒适的行长就停。
-- 重绘全部图标，分类可以折叠，设置页和手机布局也统一成同一种风格。
+*报纸视图*
 
-**扩展**
+## 主题和扩展分别做了什么
 
-- 在工具栏加上紧凑、卡片、时间线和报纸四种视图。
-- 报纸视图按 24 栅格逐版排布，像大报一样整版翻阅；长文会排成跨两版的专版。可以选摘要或全文。
-- 长文先折叠成几行，点开再展开；点标题直接打开原文。
-- 手机上加底部标签栏，另有设置页可以调间距、缩略图位置和工具栏里显示哪些视图。
+主题部分的改动——
 
-强烈建议主题和扩展一起装，上面这些视图都来自扩展。只装主题也能用，只改外观。
+- 将文章列表改成频道的形式，每篇文章放在一个气泡中，旁边显示订阅源图标，不同日期之间有分隔。
+- 跟随系统切换浅色和深色模式。
+- 在大屏幕上适当加宽阅读栏、放大字号，行宽到合适的长度就不再增加。
+- 重绘了全部图标，分类可以折叠，设置页和手机布局也统一成同样的风格。
 
-![浅色频道视图：暖纸底上的气泡文章，每篇配一张大图，左侧是分类栏](../assets/screenshots/channel.png)
+扩展部分的改动——
 
-![卡片视图：五列图片卡片，来自设计和艺术类订阅](../assets/screenshots/cards.png)
+- 在工具栏中加入「紧凑」「卡片」「时间线」和「报纸」四种视图。
+- 「报纸」视图按 24 栏网格逐版排布，可以像翻报纸一样一版一版地看，长文会排成跨两版的专版，内容可以选择显示摘要或全文。
+- 长文默认折叠成几行，点击后展开，点标题则直接打开原文。
+- 在手机上加入底部标签栏，另外有一个设置页，可以调整间距、缩略图的位置，以及工具栏中显示哪些视图。
 
-![紧凑视图：每篇一行，含来源、标题、摘要，右侧一张小图](../assets/screenshots/compact.png)
+上面提到的几种视图都来自扩展，所以**我建议主题和扩展一起安装**。只装主题也可以正常使用，只是界面换了样式，没有新的视图。
 
-![深色报纸视图：深夜蓝底上，一篇带大图的头条，旁边是一篇双栏排布的文章](../assets/screenshots/newspaper-dark.png)
+![浅色频道视图](../assets/screenshots/channel.png)
 
-## 安装
+*频道视图*
 
-下载这个仓库，把两个文件夹复制进 FreshRSS：
+![卡片视图](../assets/screenshots/cards.png)
+
+*卡片视图*
+
+![紧凑视图](../assets/screenshots/compact.png)
+
+*紧凑视图*
+
+![深色报纸视图](../assets/screenshots/newspaper-dark.png)
+
+*深色模式下的报纸视图*
+
+## 如何安装
+
+安装方法和其他 FreshRSS 主题、扩展一样，下载这个仓库后，将两个文件夹复制到 FreshRSS 的对应目录中——
 
 | 文件夹 | 复制到 | 然后 |
 | --- | --- | --- |
-| `Niltavi` | `p/themes/Niltavi` | 在 **设置 → 显示 → 主题** 里选 **Niltavi** |
-| `xExtension-NiltaviTheme` | `extensions/xExtension-NiltaviTheme` | 在 **设置 → 扩展** 里启用 **Niltavi Theme** |
+| `Niltavi` | `p/themes/Niltavi` | 在「设置 → 显示 → 主题」中选择「Niltavi」 |
+| `xExtension-NiltaviTheme` | `extensions/xExtension-NiltaviTheme` | 在「设置 → 扩展」中启用「Niltavi Theme」 |
 
-**Docker 或 NAS。** [官方镜像](https://hub.docker.com/r/freshrss/freshrss)把扩展放在挂载到 `/var/www/FreshRSS/extensions` 的卷里，把扩展文件夹放进宿主机上对应的目录即可。主题按 [FreshRSS 主题文档](https://freshrss.github.io/FreshRSS/en/admins/11_Themes.html)的做法挂载进容器：
+如果你的 FreshRSS 运行在 Docker 或 NAS 上，做法稍有不同。[官方镜像](https://hub.docker.com/r/freshrss/freshrss)将扩展目录挂载在 `/var/www/FreshRSS/extensions`，把扩展文件夹放进宿主机上对应的目录就可以了。主题则需要按 [FreshRSS 主题文档](https://freshrss.github.io/FreshRSS/en/admins/11_Themes.html)的做法单独挂载进容器：
 
 ```yaml
 services:
@@ -60,9 +74,9 @@ services:
       - ./themes/Niltavi:/var/www/FreshRSS/p/themes/Niltavi
 ```
 
-加上主题挂载后要重建容器。群晖等 NAS 的容器应用里，在存储卷设置中加同样的目录映射。更新时用新版替换这两个文件夹。
+加上主题的挂载后，需要重建一次容器才会生效。群晖等 NAS 的容器应用中，在存储卷设置里添加同样的目录映射即可。以后更新时，用新版本替换这两个文件夹就行。
 
-也可以让能访问你服务器的 AI 助手代劳：
+如果你的 AI 助手能访问服务器，也可以直接将这句话发给它，让它代为安装：
 
 > 帮我为我的 FreshRSS 实例安装 niltavi-theme：niltavi-freshrss-theme
 

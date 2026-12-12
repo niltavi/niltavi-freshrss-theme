@@ -12,44 +12,58 @@
 
 ---
 
-Niltavi brings the calm of a well-made page to [FreshRSS](https://freshrss.org). By day, stories rest on warm paper in forest-green ink, and a touch of niltava blue marks what is new. By night the paper gives way to the deep blue of a forest after dusk, and the words stay soft and clear. Generous margins, graceful type, and a few considered details. Nothing asks for your attention before the stories do.
+[FreshRSS](https://freshrss.org) is a self-hosted RSS reader with a complete feature set, but its default interface feels more like an admin panel, and once you follow a lot of feeds, a screen full of lists and buttons gets tiring to read. Niltavi for FreshRSS brings the colors and typography of [Niltavi UI](https://ui.niltavi.com/) into FreshRSS: warm cream paper in light mode, deep blue in dark mode, type size and line length tuned for reading, and the decoration the interface doesn't need removed.
 
-![The newspaper view turning three pages, opening a story as a full-page spread, and going back](docs/assets/screenshots/newspaper.gif)
+The project has two parts. **The theme changes only the look, and the extension adds new reading views.** You can install either one on its own.
 
-**The theme**
+![The newspaper view turning three pages, opening a story, and going back](docs/assets/screenshots/newspaper.gif)
 
-- Lays out your feeds like a channel: each story in a soft bubble beside its feed's icon, with a marker for every day.
-- Follows your system between warm paper by day and night-forest blue after dark.
-- Widens the reading column and type on large screens, and stops at a comfortable line length.
-- Redraws the icons, folds the category tree, and restyles the settings pages and the phone layout to match.
+*Newspaper view*
 
-**The extension**
+## What the theme and the extension do
 
-- Adds compact, card, timeline, and newspaper views to the toolbar.
-- Sets the newspaper view page by page on a 24-column grid, turned like a broadsheet. A long story becomes a two-page spread. Show excerpts or the full text.
-- Folds long stories to a few lines until you open them, and opens the original article when you click a title.
-- Adds a tab bar on phones, and a settings page for spacing, thumbnail side, and the views in the toolbar.
+The theme changes—
 
-We strongly recommend installing both: the extension brings the views you see here. The theme also works on its own and changes only the look.
+- Turns the article list into a channel: each story sits in a bubble with its feed icon beside it, and days are separated by dates.
+- Switches between light and dark mode with the system.
+- Widens the reading column and enlarges the type on large screens, and stops once the line length is comfortable.
+- Redraws every icon, makes categories collapsible, and brings the settings pages and the phone layout into the same style.
 
-![The channel view in light mode: stories in bubbles on warm paper, each with a large picture, beside the category sidebar](docs/assets/screenshots/channel.png)
+The extension changes—
 
-![The card view: a five-column grid of picture cards from design and art feeds](docs/assets/screenshots/cards.png)
+- Adds four views to the toolbar: Compact, Cards, Timeline, and Newspaper.
+- Newspaper lays stories out page by page on a 24-column grid, so you can leaf through it like a paper. Long stories become a spread across two pages, and you can choose excerpts or full text.
+- Folds long stories to a few lines until you click them, and opens the original when you click a title.
+- Adds a bottom tab bar on phones, plus a settings page for spacing, thumbnail position, and which views appear in the toolbar.
 
-![The compact view: one row per story with source, title, excerpt, and a small picture on the right](docs/assets/screenshots/compact.png)
+All the views above come from the extension, so **I recommend installing the theme and the extension together**. The theme alone works fine too; you get the new look without the new views.
 
-![The newspaper view in dark mode: a lead story with a large picture beside a second story in two columns, on deep night blue](docs/assets/screenshots/newspaper-dark.png)
+![Channel view in light mode](docs/assets/screenshots/channel.png)
 
-## Install
+*Channel view*
 
-Download this repository and copy two folders into your FreshRSS installation:
+![Cards view](docs/assets/screenshots/cards.png)
+
+*Cards view*
+
+![Compact view](docs/assets/screenshots/compact.png)
+
+*Compact view*
+
+![Newspaper view in dark mode](docs/assets/screenshots/newspaper-dark.png)
+
+*Newspaper view in dark mode*
+
+## How to install
+
+Install it like any other FreshRSS theme and extension: download this repository and copy the two folders into FreshRSS—
 
 | Folder | Copy to | Then |
 | --- | --- | --- |
-| `Niltavi` | `p/themes/Niltavi` | Choose **Niltavi** under **Settings → Display → Theme** |
-| `xExtension-NiltaviTheme` | `extensions/xExtension-NiltaviTheme` | Enable **Niltavi Theme** under **Settings → Extensions** |
+| `Niltavi` | `p/themes/Niltavi` | Choose **Niltavi** in **Settings → Display → Theme** |
+| `xExtension-NiltaviTheme` | `extensions/xExtension-NiltaviTheme` | Enable **Niltavi Theme** in **Settings → Extensions** |
 
-**Docker or a NAS.** The [official image](https://hub.docker.com/r/freshrss/freshrss) keeps extensions in a volume at `/var/www/FreshRSS/extensions`: put the extension folder in the host folder mapped there. Mount the theme folder into the container, as the [FreshRSS theme guide](https://freshrss.github.io/FreshRSS/en/admins/11_Themes.html) suggests:
+If FreshRSS runs in Docker or on a NAS, the steps differ a little. The [official image](https://hub.docker.com/r/freshrss/freshrss) mounts the extensions folder at `/var/www/FreshRSS/extensions`, so put the extension folder in the matching folder on the host. The theme needs its own mount into the container, as the [FreshRSS theme docs](https://freshrss.github.io/FreshRSS/en/admins/11_Themes.html) describe:
 
 ```yaml
 services:
@@ -60,9 +74,9 @@ services:
       - ./themes/Niltavi:/var/www/FreshRSS/p/themes/Niltavi
 ```
 
-Recreate the container after adding the theme mount. On Synology and similar NAS apps, add the same folder mapping in the container's volume settings. To update, replace both folders with the new ones.
+After adding the theme mount, recreate the container once for it to take effect. In Synology and similar NAS container apps, add the same folder mapping in the volume settings. To update later, replace both folders with the new version.
 
-You can also ask an AI assistant with access to your server:
+If your AI assistant can reach the server, you can also send it this line and let it do the install:
 
 > Install niltavi-theme on my FreshRSS instance: niltavi-freshrss-theme
 
